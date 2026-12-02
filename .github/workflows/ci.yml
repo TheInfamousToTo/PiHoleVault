@@ -121,7 +121,7 @@ jobs:
   e2e:
     # Only worth the ~5 minutes once the quick checks pass.
     needs: [backend, frontend]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Playwright has no chromium build for ubuntu-26.04 yet
     timeout-minutes: 30
     defaults:
       run:
